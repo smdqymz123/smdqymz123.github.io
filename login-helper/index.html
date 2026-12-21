@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>登录状态助手 · 蓝眼猫</title><link rel="stylesheet" href="../style.css">
+<style>input,select{display:block;width:100%;padding:12px;margin:8px 0 18px;border:1px solid #d7e0ef;border-radius:10px;font:inherit;background:white}label{font-weight:600}.status{padding:18px;background:#edf4ff;border-radius:14px;white-space:pre-line}button{margin:8px 8px 8px 0}article{max-width:680px}#note{min-height:27px;color:#2753b1}</style>
+<nav><a class="brand" href="../"><img src="../cat.png" alt="">蓝眼猫</a><a href="../">← 软件中心</a></nav><article><span class="eyebrow">LOCAL ONLY / 本地记录</span><h1>登录状态助手</h1><p>记住授权何时到期，不保存登录凭证。</p>
+<div class="status" id="status" role="status">尚未填写记录</div><p><small>这是手动记录工具，并不连接账号或自动检测登录。Cookie、SessionID、Access Token 和 Refresh Token 均不会读取、显示或导出。</small></p>
+<form id="form"><label>应用名称（不要填写账号或令牌）<input id="name" maxlength="60" placeholder="例如：我的工作台" required></label>
+<label>最近确认的登录状态<select id="state"><option value="unknown">待确认</option><option value="yes">已登录</option><option value="no">已退出</option></select></label>
+<label>访问授权到期时间（可留空）<input type="datetime-local" id="access"></label>
+<label>刷新授权到期时间（可留空）<input type="datetime-local" id="refresh"></label>
+<button class="btn" type="submit">保存到此浏览器</button><button id="clear" type="button">清除记录</button></form><p id="note" aria-live="polite"></p>
+<details><summary>记录存在哪里？</summary><p>只存于此浏览器的 localStorage，不上传、不跨设备同步。隐私模式或清理站点数据会丢失记录。请勿在名称里粘贴凭证。时间使用当前设备时区；提醒仅在页面打开时更新，不会发后台通知。</p></details>
+<details><summary>能自动续期吗？</summary><p>不能。本工具不申请 cookies 权限，不注入网页，不调用授权服务器。自动登录和续期需要你的应用通过官方 OAuth 流程单独集成。</p></details></article><footer>BlueEyesCat · 登录状态助手 v1.0<a href="../">软件中心</a></footer><script src="helper.js"></script></html>
