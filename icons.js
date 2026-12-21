@@ -1,0 +1,1 @@
+const icons=[["#265ee9", "#e4eeff", "M3 5h18v14H3z M7 12l3 3 7-7"], ["#9c53ce", "#f4eaff", "M3 3h18v18H3z M3 17l6-7 5 6 3-3 4 4 M16 7h1"], ["#087d64", "#dff7ed", "M3 5h18v14H3z M3 10h18 M3 15h18 M10 5v14"], ["#ad5e17", "#fff0d9", "M3 4h18v16H3z M10 8l6 4-6 4z"]]
